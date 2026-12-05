@@ -1,3 +1,7 @@
-# rvf2A : installeurs de test
+# rvf2A-releases
+rvf2A releases - Windows VST3 builds
 
-Compresseur optique à lampes de la série rvf (RVFAudio). Installeurs Windows dans les releases (0.5.0 : ancien nom rvfA2).
+## Support the project
+
+The rvf plugins are free. If one found its way into your mixes, you can help fund
+hardware time for the next capture: https://ko-fi.com/rvfaudio
